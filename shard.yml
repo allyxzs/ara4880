@@ -1,0 +1,10 @@
+name: ara4880
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Capsule Wardrobe Planner — Local capsule wardrobe planner with goals, tasks, deadlines and on-device reminders (ARA 4880, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4880:
+    main: src/main.cr
